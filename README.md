@@ -1,0 +1,2 @@
+# Qualit-
+Bienvenue dans le presse-papiers Gboard. Le texte que vous copiez est enregistré ici.
